@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.streamlit/config.toml
+.vscode/
+.DS_Store
+*.pdf
+*.docx

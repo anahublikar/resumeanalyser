@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+docx2txt
+pandas
+plotly
+scikit-learn
+requests
+reportlab
